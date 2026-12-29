@@ -277,3 +277,13 @@ Made with ❤️ by **Rahul Loyal Dalmas** × **Shruhh.inc**
 © 2026 Shruhh.inc — All Rights Reserved.
 
 </div>
+
+<!-- GREENPULSE:START -->
+### Project Pulse
+
+**Next Iteration Idea**  
+- Implement IndexedDB auto‑save for notes to prevent data loss on refresh.  
+- Add a CSS‑variable based dark/light theme toggle without altering existing components.
+
+*Generated on 2026‑12‑29*
+<!-- GREENPULSE:END -->
