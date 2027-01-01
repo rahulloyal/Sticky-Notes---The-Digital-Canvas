@@ -280,10 +280,10 @@ Made with ❤️ by **Rahul Loyal Dalmas** × **Shruhh.inc**
 
 <!-- GREENPULSE:START -->
 ### Project Pulse
+**Sticky Notes – The Digital Canvas** lets you capture ideas instantly on a clean, lightweight interface. Built with simplicity in mind, the codebase follows strict linting and modular patterns to ensure maintainability, clarity, and reliability.  
+- **Installation:** `git clone https://github.com/rahulloyal/Sticky-Notes---The-Digital-Canvas.git && cd Sticky-Notes---The-Digital-Canvas && npm install`  
+- **Run:** `npm start` to launch the local server.  
+- **Contribute:** Follow the CONTRIBUTING guide and submit pull requests with clear commit messages.  
 
-**Next Iteration Idea**  
-- Implement IndexedDB auto‑save for notes to prevent data loss on refresh.  
-- Add a CSS‑variable based dark/light theme toggle without altering existing components.
-
-*Generated on 2026‑12‑29*
+*Generated on 2027‑01‑01*
 <!-- GREENPULSE:END -->
